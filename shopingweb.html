@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style>
+        body{
+            box-sizing:border-box;
+            margin: 0%;
+            background-color: #ffebeb;
+             
+        }
+        
+        header nav{
+           
+            width: 100%;
+            height: 100px;
+            position: sticky;
+            
+        }
+            
+           
+
+        .nav-links{
+             
+            display: flex;
+             align-items: center;
+             justify-content: flex-end;
+             gap: 30px;
+
+           }   
+           
+            
+        
+        a{
+        
+            color: #4A4A4A;
+           font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-decoration: none;
+            margin-right: 10px ;
+        }
+        a:hover{
+            transition: all;
+            color: rgb(210, 99, 117);
+        }
+
+        .logo{
+          display: flex;
+          align-content: center;
+        
+          gap: 40px;
+        color:rgb(247, 133, 145);
+        font-size: 40px;
+       padding-top: 20px;
+        margin-left: 10px;
+        font-family:Lucida Handwriting ; 
+        font-weight:bold; 
+        }
+        .contain-img{
+            margin-top: 70px;
+            
+            height: 150px;
+           
+            background-image: url(backstyle2.png);
+            background-size: cover;
+            color: whitesmoke;
+            font-size: 5rem;
+            text-align: center;
+           
+        }
+        .contain-img .text-img{
+            padding: 15px;
+            
+
+        }
+        .product-img{
+            display: flex;
+            justify-content: space-around;
+            margin-top: 50px;
+            
+            
+        }
+         .img1{
+            border:  1px solid #4A4A4A;
+            height: 200px;
+            width: 200px;
+            border-radius: 15px;
+            background-image: url(pinkdress.jpg);
+            background-size: cover;
+           
+           
+        }
+         .img2{
+            border: 1px solid #4A4A4A;
+            height: 200px;
+            width: 200px;
+             border-radius: 15px;
+             background-image: url(pinkbag.jpg);
+        }
+         .img3{
+            border: 1px solid #4A4A4A ;
+            height: 200px;
+            width: 200px;
+             border-radius: 15px;
+             background-image: url(top2.jpg);
+        }
+         .img4{
+            border: 1px solid #4A4A4A;
+            height: 200px;
+            width: 200px;
+             border-radius: 15px;
+             background-image: url(perfume.jpg);
+            
+        }
+        .img-box1{
+            height: 300px;
+            width: 200px;
+           
+            padding: 20px;
+            transition: all 0.3s ease;
+            
+            
+       
+        }
+        
+        .img-box2{
+            height: 300px;
+            width: 200px;
+           padding: 20px;
+           
+        }
+       
+        .img-box3{
+            height: 300px;
+            width: 200px;
+            padding: 20px;
+              
+        }
+       
+        .img-box4{
+            height: 300px;
+            width: 200px;
+             padding: 20px;
+             
+
+        }
+       
+        .img-name{
+            margin-top: 20px;
+            font-size: 25px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color:rgb(215, 102, 113);
+             
+
+            
+        }
+        
+        .img-box1 .button{
+           
+           display: block;
+           margin: 0 auto;
+          
+           width: 200px;
+           height:35px ;
+           margin-top: 10px;
+           border: none;
+           background-color: rgb(255, 143, 161);
+           color: white;
+           font-size: 20px;
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+           
+        }
+        .button:hover{
+            transform: scale(1.1);
+
+        }
+        .img-box2 .button{
+           
+            display: block;
+           margin: 0 auto;
+          
+           width: 200px;
+           height:35px ;
+           margin-top: 10px;
+           border: none;
+           background-color: rgb(255, 143, 161);
+           color: white;
+           font-size: 20px;
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+           
+        }
+        .button:hover{
+          
+            transform: scale(1.1);
+
+        }
+        .img-box3 .button{
+           
+           display: block;
+           margin: 0 auto;
+          
+           width: 200px;
+           height:35px ;
+           margin-top: 10px;
+           border: none;
+           background-color: rgb(255, 143, 161);
+           color: white;
+           font-size: 20px;
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+           
+        }
+        .button:hover{
+            transform: scale(1.1);
+
+        }
+        .img-box4 .button{
+           
+           display: block;
+           margin: 0 auto;
+          
+           width: 200px;
+           height:35px ;
+           margin-top: 10px;
+           border: none;
+           background-color: rgb(255, 143, 161);
+           color: white;
+           font-size: 20px;
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       
+           
+        }
+        .button:hover{
+            transform: scale(1.1);
+
+        }
+       
+
+    </style>
+</head>
+<body>
+    <header>
+       
+         <nav>
+         <div class="logo">VELORA</div>
+       <div class="nav-links">
+            <a href="">HOME</a>
+            <a href="">ABOUT</a>
+            <a href="">SHOP</a>
+            <a href="">CONTACT</a>
+            <a href=""> <i class="fa-solid fa-bag-shopping" style="font-size: 25px;"></i></a>
+            <a href=""><i class="fa-regular fa-circle-user" style="font-size: 25px; margin-right: 10px;" ></i></a></div>
+        </nav>
+    </header>
+    <main class="container">
+        <div class="container-style">
+        <div class="contain-img"><div class="text-img">New collection is live now!</div>
+        </div>
+          <div class="product-img">
+            <div class="img-box1" ><div class="img1" ></div> <div class="img-name" >Dresses</div><hr> <button class="button"> see more</button></div>
+            <div class="img-box2"><div class="img2"></div><div class="img-name">Bags</div><hr><button class="button"> see more</button></div>
+            <div class="img-box3"><div class="img3"></div><div class="img-name">Tops</div><hr><button class="button"> see more</button></div>
+           <div class="img-box4"> <div class="img4"></div><div class="img-name">Perfumes</div><hr><button class="button"> see more</button></div>
+
+          </div>
+          
+       </div> 
+    </main>
+    
+</body>
+</html>
